@@ -1,0 +1,168 @@
+<header class="th-header header-layout1">
+  <div class="sticky-wrapper">
+    <div class="container th-container2">
+      <div class="menu-area">
+        <div class="row align-items-center">
+          <div class="col-auto">
+            <div class="header-logo">
+              <a href="/home"
+                ><img
+                  src="assets/img/Intio-logo.png"
+                  style="height: 150px; width: 150px"
+                  alt="INTIO  "
+              /></a>
+            </div>
+          </div>
+          <div class="col-auto">
+            <nav class="main-menu d-none d-lg-inline-block">
+              <ul>
+                <li>
+                  <a href="/home">Home</a>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="#">Design Type</a>
+                  <ul class="sub-menu">
+                    <li><a href="/living-room">Living Room</a></li>
+                    <li><a href="/bedroom">Bedroom</a></li>
+                    <li><a href="/kids-room">Kids Room</a></li>
+                    <li><a href="/dining-room">Dining Room</a></li>
+                    <li><a href="/study-office">Study/Home Office</a></li>
+                    <li><a href="/modular-kitchen">Modular Kitchen</a></li>
+                    <li><a href="/island-kitchen">Island Kitchen</a></li>
+                    <li><a href="/apartment">Apartment</a></li>
+                    <li><a href="/luxary-villa">Luxary Villa</a></li>
+                    <li><a href="/office-interior">Office Interior</a></li>
+                  </ul>
+                </li>
+                <li class="menu-item-has-children">
+                  <a href="#">Services</a>
+                  <ul class="sub-menu">
+                    <li><a href="/service-design-styling">Interior Design Styling</a></li>
+                    <li><a href="/service-turnkey-solutions">Turnkey Solutions</a></li>
+                    <li><a href="/service-virtual-consultation">Virtual Consultation</a></li>
+                    <li><a href="/service-3d-renders">3D Renders & walkthroughs</a></li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="/inspiration">Inspiration</a>
+                </li>
+
+                <li><a href="/portfolio">Portfolio</a></li>
+                <li><a href="/packages">Packages</a></li>
+                <li>
+                  <a href="/about-us">About Us</a>
+                </li>
+                <li><a href="/contact">Contact</a></li>
+              </ul>
+            </nav>
+          </div>
+          <div class="col-auto">
+            <div class="header-button d-none d-lg-flex">
+              <a href="/contact" class="th-btn black-border">Get Free Consultant</a>
+              <a (click)="openSidebar()" class="icon-btn menu-btn d-none d-lg-block">
+                <i class="fa-regular fa-bars"></i>
+              </a>
+            </div>
+            <div class="header-button">
+              <button type="button" class="th-menu-toggle d-inline-block d-lg-none">
+                <i class="far fa-bars"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="side-menu" [ngClass]="{ active: openSidebarMenu }">
+  <div class="sidemenu-content">
+    <div class="d-flex justify-content-end">
+      <button class="close-btn sideMenuCls" (click)="closeSidebar()">
+        <i class="far fa-times text-2xl"></i>
+      </button>
+    </div>
+    <div class="widget footer-widget mb-0">
+      <div class="th-widget-about">
+        <div class="about-logo">
+          <a href="/home"><img src="assets/img/Intio-logo.png" alt="INTIO Interiors" /></a>
+        </div>
+        <p class="about-text" style="color: black">
+          Minimal interiors often feel larger than they are. Neutral colors, natural materials, and
+          an uncluttered layout help reflect light and create an airy,
+        </p>
+      </div>
+    </div>
+    <div class="widget footer-widget">
+      <h3 class="widget_title">Social Media:</h3>
+      <div class="th-social">
+        <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.twitter.com/"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.linkedin.com/"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.pinterest.com/"><i class="fab fa-pinterest-p"></i></a>
+        <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="popup-search-box d-none d-lg-block">
+  <button class="searchClose"><i class="fal fa-times"></i></button>
+  <form action="#">
+    <input type="text" placeholder="What are you looking for?" />
+    <button type="submit"><i class="fal fa-search"></i></button>
+  </form>
+</div>
+
+<div class="overlay" [ngClass]="{ show: openSidebarMenu }" (click)="closeSidebar()"></div>
+<div class="th-menu-wrapper">
+  <div class="th-menu-area text-center">
+    <button class="th-menu-toggle"><i class="fal fa-times"></i></button>
+    <div class="mobile-logo">
+      <a href="/home"
+        ><img
+          src="assets/img/Intio-logo.png"
+          alt="INTIO Interiors"
+          style="max-width: 150px; height: auto"
+      /></a>
+    </div>
+    <div class="th-mobile-menu">
+      <ul>
+        <li>
+          <a href="/home">Home</a>
+        </li>
+        <li class="menu-item-has-children">
+          <a href="#">Design Type</a>
+          <ul class="sub-menu">
+            <li><a href="/living-room">Living Room</a></li>
+            <li><a href="/bedroom">Bedroom</a></li>
+            <li><a href="/kids-room">Kids Room</a></li>
+            <li><a href="/living-room">Living Room</a></li>
+            <li><a href="/dining-room">Dining Room</a></li>
+            <li><a href="/study-office">Study/Home Office</a></li>
+            <li><a href="/modular-kitchen">Modular Kitchen</a></li>
+            <li><a href="/island-kitchen">Island Kitchen</a></li>
+            <li><a href="/apartment">Apartment</a></li>
+            <li><a href="/luxary-villa">Luxary Villa</a></li>
+            <li><a href="/office-interior">Office Interior</a></li>
+          </ul>
+        </li>
+        <li class="menu-item-has-children">
+          <a href="#">Services</a>
+          <ul class="sub-menu">
+            <li><a href="/service-design-styling">Interior Design Styling</a></li>
+            <li><a href="/service-turnkey-solutions">Turnkey Solutions</a></li>
+            <li><a href="/service-virtual-consultation">Virtual Consultation</a></li>
+            <li><a href="/service-3d-renders">3D Renders & walkthroughs</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="/inspiration">Inspiration</a>
+        </li>
+        <li><a href="/portfolio">Portfolio</a></li>
+        <li><a href="/packages">Packages</a></li>
+        <li><a href="/about-us">About Us</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</div>
