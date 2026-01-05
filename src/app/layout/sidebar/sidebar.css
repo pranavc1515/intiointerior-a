@@ -1,0 +1,250 @@
+.th-header,
+.header-layout1,
+.sticky-wrapper,
+.menu-area {
+  overflow: visible !important;
+  position: relative;
+  z-index: 9999;
+}
+.main-menu > ul > li {
+  position: relative !important;
+}
+
+.main-menu > ul > li > .sub-menu {
+  position: absolute !important;
+  top: 100% !important;
+  left: 0 !important;
+  z-index: 10000 !important;
+  display: block;
+  margin-top: 0 !important;
+  background: #fff;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.main-menu > ul > li:hover > .sub-menu {
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.sticky-wrapper {
+  overflow: visible !important;
+}
+.sub-menu {
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  border: 1px solid #eee;
+}
+/* Sidebar wrapper */
+.th-menu-wrapper {
+  position: fixed;
+  top: 0;
+  right: -400px; /* hidden initially */
+  width: 400px;
+  height: 100vh;
+  background: #ffffff;
+  z-index: 20000;
+  transition: right 0.4s ease-in-out;
+  overflow-y: auto;
+  padding: 30px 20px;
+  box-shadow: -2px 0 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Active state when open */
+.th-menu-wrapper.active {
+  right: 0;
+}
+
+/* Overlay background */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 19900;
+  animation: fadeIn 0.3s;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Overlay */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 20000; /* BELOW sidebar */
+}
+body.sidebar-open {
+  overflow: hidden;
+}
+.th-menu-wrapper {
+  position: fixed;
+  top: 0;
+  right: -450px; /* hidden initially */
+  width: 450px;
+  height: 100vh;
+  background: #fff;
+  z-index: 30000;
+  transition: right 0.4s ease-in-out;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: -3px 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.th-menu-wrapper.active {
+  right: 0; /* visible state */
+}
+
+/* Dark overlay */
+.menu-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 20000;
+}
+body,
+html {
+  overflow-x: visible !important;
+}
+.th-header {
+  position: relative;
+  z-index: 999;
+}
+
+.main-menu .sub-menu {
+  position: absolute;
+  z-index: 1000;
+}
+
+.th-menu-area {
+  padding: 30px;
+}
+
+.th-menu-wrapper {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 350px;
+  height: 100vh;
+  background: #fff;
+  transform: translateX(100%);
+  transition: transform 0.4s ease-in-out;
+  z-index: 10001; /* sidebar above overlay */
+}
+
+.th-menu-wrapper.active {
+  transform: translateX(0);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  z-index: 10000; /* behind sidebar */
+}
+
+.overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.th-menu-area {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 30px;
+  overflow-y: auto; /* scrolling if content overflow */
+}
+/* .menu-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 99999;
+  background: #222;
+  color: #fff;
+  padding: 10px 15px;
+  cursor: pointer;
+} */
+
+.menu-btn {
+  display: inline-block;
+  width: var(--btn-size, 56px);
+  height: var(--btn-size, 56px);
+  line-height: var(--btn-size, 56px);
+  font-size: var(--btn-font-size, 18px);
+  background-color: var(--icon-bg, transparent);
+  border: 1px solid #999999;
+  border-radius: 50%;
+  color: var(--title-color);
+  text-align: center;
+  -webkit-transition: 0.4s ease-in-out;
+  transition: 0.4s ease-in-out;
+}
+.menu-btn a {
+  color: var(--title-color);
+}
+.menu-btn:hover {
+  background-color: var(--theme-color);
+  color: var(--white-color);
+  border-color: var(--theme-color);
+}
+.menu-btn.th-radius {
+  border-radius: 100px;
+}
+.side-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 350px;
+  height: 100vh;
+  background: #fff;
+  transform: translateX(100%);
+  transition: transform 0.4s ease;
+  z-index: 100001;
+  padding: 30px;
+}
+
+.side-menu.active {
+  transform: translateX(0);
+}
+
+.close-btn {
+  color: #ff833b;
+  border-color: #ff833b;
+  -webkit-transform: rotate(90deg);
+  -ms-transform: rotate(90deg);
+  transform: rotate(90deg);
+  border-radius: 20px;
+  height: 40px;
+  width: 40px;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s;
+  z-index: 100000;
+}
+
+.overlay.show {
+  opacity: 1;
+  visibility: visible;
+}

@@ -1,0 +1,41 @@
+.counter-area2 {
+  position: relative; /* anchor absolute shapes */
+  overflow: visible !important; /* allow image outside */
+  background: white;
+}
+
+/* Make shape stick to bottom-right inside this section */
+.counter-area2 .shape-mockup {
+  position: absolute;
+  bottom: 30%;
+  right: inherit;
+  z-index: 10;
+  pointer-events: none; /* avoid blocking other content */
+}
+
+.counter-area2 .shape-mockup img {
+  width: auto;
+  max-width: 550px;
+  height: auto;
+  display: block;
+}
+/* Force 2 cards per row inside this section */
+.counter-area2 .counter-card_wrapp.style3 {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 100px !important;
+  margin-top: 24px;
+}
+
+/* Make each card fill its grid cell */
+.counter-area2 .counter-card_wrapp.style3 .counter-card {
+  width: 100% !important;
+  float: none !important;
+}
+
+/* Mobile: 1 per row */
+@media (max-width: 767.98px) {
+  .counter-area2 .counter-card_wrapp.style3 {
+    grid-template-columns: 1fr !important;
+  }
+}
