@@ -137,3 +137,41 @@ body {
 .panorama-img {
   display: block !important;
 }
+.choose-box {
+  max-width: 320px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.choose-box .box-text {
+  max-width: 260px;
+  margin: 0 auto;
+}
+/* SUB TITLE */
+.text-anime {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+/* MAIN TITLE */
+.split-text {
+  overflow: hidden;
+}
+
+.split-text span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 0.9s ease forwards;
+  animation-delay: 0.3s;
+}
+
+/* KEYFRAMES */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -4,12 +4,14 @@ import { Footer } from '../footer/footer';
 import { CommonModule } from '@angular/common';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import Swiper from 'swiper';
-import { EffectCoverflow, Navigation } from 'swiper/modules';
-
+import { Autoplay, EffectCoverflow, Navigation, Pagination } from 'swiper/modules';
+import gsap from 'gsap';
+import ScrollTrigger from 'gsap/ScrollTrigger';
 Swiper.use([EffectCoverflow, Navigation]);
+gsap.registerPlugin(ScrollTrigger);
 import { Mousewheel } from 'swiper/modules';
 
-Swiper.use([Mousewheel]);
+Swiper.use([Autoplay, Mousewheel, Pagination]);
 @Component({
   selector: 'app-home',
   imports: [Footer, CommonModule, FormsModule, ReactiveFormsModule],
@@ -335,6 +337,31 @@ export class Home {
         1400: { slidesPerView: 4 },
       },
     });
+    new Swiper('#chooseSlide', {
+      loop: true,
+      centeredSlides: true,
+      spaceBetween: 70,
+
+      autoplay: {
+        delay: 1000,
+        disableOnInteraction: false,
+      },
+
+      pagination: {
+        el: '.swiper-pagination',
+        type: 'progressbar',
+      },
+
+      breakpoints: {
+        0: { slidesPerView: 1 },
+        768: { slidesPerView: 2 },
+        1200: { slidesPerView: 3 },
+        1400: { slidesPerView: 4 },
+      },
+    });
+
+    gsap.fromTo('.text-anime', { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 1 });
+
     const swiper = new Swiper('#gallerySlider4', {
       effect: 'coverflow',
       coverflowEffect: {
